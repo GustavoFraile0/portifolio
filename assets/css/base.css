@@ -1,0 +1,92 @@
+/* ==========================================================================
+   BASE — reset, design tokens (CSS custom properties), tipografia e efeitos de fundo (grid + scanlines)
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box
+}
+
+ :root {
+    --cyan: #00e5a8;
+    --pink: #ff0080;
+    --purple: #8b00ff;
+    --green: #00ff88;
+    --amber: #f59e0b;
+    --bg0: #050f14;
+    --bg1: #081820;
+    --bg2: #0d2030;
+    --bg3: #112535;
+    --text: #cceedd;
+    --muted: #8fbfaa;
+    --muted2: #78a592;
+    --glass: rgba(0, 229, 168, 0.04);
+    --border: rgba(0, 229, 168, 0.14);
+    --nav-h: 72px;
+    --container: 1440px;
+    --gutter: clamp(24px, 6vw, 80px);
+    /* padding lateral: gutter, ou o que sobra além do container (centraliza em telas grandes) */
+    --pad-x: max(var(--gutter), calc((100% - var(--container)) / 2));
+}
+
+body {
+    background: var(--bg0);
+    color: var(--text);
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    overflow-x: hidden
+}
+
+@media (pointer: fine) {
+    body {
+        cursor: crosshair
+    }
+}
+
+/* seleção de texto no verde do tema, com texto escuro */
+::selection {
+    background: var(--cyan);
+    color: var(--bg0)
+}
+
+::-moz-selection {
+    background: var(--cyan);
+    color: var(--bg0)
+}
+
+ ::-webkit-scrollbar {
+    width: 3px
+}
+
+ ::-webkit-scrollbar-track {
+    background: var(--bg0)
+}
+
+ ::-webkit-scrollbar-thumb {
+    background: var(--cyan);
+    border-radius: 2px
+}
+/* GRID + SCANLINES */
+
+body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: linear-gradient(rgba(0, 229, 168, .025) 1px, transparent 1px), linear-gradient(90deg, rgba(0, 229, 168, .025) 1px, transparent 1px);
+    background-size: 50px 50px;
+    pointer-events: none;
+    z-index: 0
+}
+
+body::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(0, 0, 0, .03) 2px, rgba(0, 0, 0, .03) 4px);
+    pointer-events: none;
+    z-index: 998
+}

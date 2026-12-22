@@ -1,0 +1,35 @@
+# Gustavo Araujo Fraile
+
+> Desenvolvedor Full Stack em São Paulo (SP), com mais de 3 anos de experiência em projetos freelance e ambientes corporativos. Atua como freelancer pela Single Future com Angular, Java/Spring Boot e PostgreSQL.
+
+Principais: Angular 18, React, TypeScript, Java 17, Spring Boot 3, PostgreSQL, Docker e Git.
+Experiência: PHP/Laravel, WordPress, Node.js, Python, MySQL, AWS e agentes autônomos de IA (LangGraph, Pydantic AI, CrewAI, OpenAI Agents SDK).
+
+## Perfis
+- [Portfólio](https://gustavofraile0.github.io/portifolio/): experiência, projetos, certificações e contato
+- [GitHub](https://github.com/GustavoFraile0): código-fonte dos projetos
+- [LinkedIn](https://linkedin.com/in/gustavo-fraile): perfil profissional
+
+## Projetos em destaque
+- Plataforma de Gestão Acadêmica: Angular 18, Spring Boot 3, Java 17 e PostgreSQL, com JWT e permissões por papéis. Projeto da Single Future, sem código público
+- [Order Platform](https://github.com/GustavoFraile0/order-platform): gestão de produtos e estoque com React e ASP.NET Core
+- [Colégio Horizonte](https://github.com/GustavoFraile0/homepageinstitucional): site institucional de escola fictícia, com Sass, GSAP e blog no Supabase. Desafio técnico, projeto em equipe
+
+## Experiência
+- Single Future: Desenvolvedor Full Stack, freelancer (jan 2024 - atual)
+- Grupo Webnauta: Desenvolvedor Full Stack / Web Designer (nov 2025 - jul 2026)
+- Cyber House: Suporte ao Cliente (mar 2021 - jun 2021)
+
+## Certificações
+- Engenharia de Software, 100h (FIAP, out 2025)
+- Java Fundamentos, 60h (FIAP, jul 2026)
+- Agentes Autônomos (Agentic AI), 40h (jul 2026)
+
+## Formação
+- Análise e Desenvolvimento de Sistemas, Universidade Cruzeiro do Sul (set 2025 - set 2027, cursando)
+- Técnico em Informática para Internet, Senac SP (abr 2024 - jun 2025)
+- Extensão em Web Design, Senac SP (jul 2023 - ago 2023)
+
+## Contato
+- E-mail: gustavofraile182006@gmail.com
+- Localização: São Paulo, SP, Brasil
